@@ -1,18 +1,17 @@
-# Previews of adventure game GIFs and Memes
 
 ## Index
 
 * [Indiana Jones and the Fate of Atlantis](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#indiana-jones-and-the-fate-of-atlantis)
 
-* [King's Quest III - To Heir is Human](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#King's-Quest-III---To-Heir-is-Human)
+* [King's Quest III - To Heir is Human](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#Kings-Quest-III---To-Heir-is-Human)
 
-* [King's Quest VI - Heir Today, Gone Tomorrow](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#King's-Quest-VI---Heir-Today,-Gone-Tomorrow)
+* [King's Quest VI - Heir Today, Gone Tomorrow](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#Kings-Quest-VI---Heir-Today,-Gone-Tomorrow)
 
 * [Loom](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#Loom)
 
 * [The Secret of Monkey Island](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#The-Secret-of-Monkey-Island)
 
-* [Monkey Island 2 LeChuck's Revenge](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#Monkey-Island-2-LeChuck's-Revenge)
+* [Monkey Island 2 LeChuck's Revenge](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#Monkey-Island-2-LeChucks-Revenge)
 
 * [The Curse of Monkey Island](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#The-Curse-of-Monkey-Island)
 
