@@ -238,13 +238,15 @@ Some gifs may have been upscaled and/or slightly edited
 ***
 
 ### Commodore Sixtyfour
-![Commodore Sixtyfour](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Other_Stuff/Commodore%20Soxtyfour.jpg)
+![Commodore Sixtyfour](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Other_Stuff/Commodore%20Sixtyfour.jpg)
 
 
 
 ***
 
-### Tex Murphy Mean Streets - a pixelated noir dumpster fire (AI) [Tex Murphy Mean Streets - a pixelated noir dumpster fire (AI)](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Other_Stuff/Tex%20Murphy%20Mean%20Streets%20-%20a%20pixelated%20noir%20dumpster%20fire%20(AI).mp4)
+### Tex Murphy Mean Streets - a pixelated noir dumpster fire (AI)
+
+[![Tex Murphy Mean Streets - a pixelated noir dumpster fire AI](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Other_Stuff/Tex%20Murphy%20Mean%20Streets%20thumb.jpg)](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Other_Stuff/Tex%20Murphy%20Mean%20Streets%20-%20a%20pixelated%20noir%20dumpster%20fire%20(AI).mp4)
 
 
 ***
@@ -293,7 +295,8 @@ Some gifs may have been upscaled and/or slightly edited
 ***
 
 ### Mean Rolling Streets PainTrain Thunder
-![Mean Rolling Streets PainTrain Thunder](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/PAINTRAIN/Mean%20Rolling%20Streets%20PainTrain%20Thunder.mp4)
+[![Mean Rolling Streets PainTrain Thunder]
+https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/PAINTRAIN/Mean%20Rolling%20Streets.jpg)](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/PAINTRAIN/Mean%20Rolling%20Streets%20PainTrain%20Thunder.mp4)
 
 
 ***
@@ -331,8 +334,6 @@ Some gifs may have been upscaled and/or slightly edited
 ![PQ2 SQH Chief Icecream](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/PAINTRAIN/PQ2%20SQH%20Chief%20Icecream.png)
 
 
-
-
 ***
 
 ### Ride the PainTrain
@@ -348,23 +349,22 @@ Some gifs may have been upscaled and/or slightly edited
 ***
 
 ### Werner Herzog describes CGA
-![Werner Herzog describes CGA](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/PAINTRAIN/Werner%20Herzog%20describes%20CGA.mp4)
+[![Werner Herzog describes CGA](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/PAINTRAIN/Werner%20Herzog.jpg)](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/PAINTRAIN/Werner%20Herzog%20describes%20CGA.mp4)
 
 
 </details>
+
 <Details><Summary>SQH Related</summary>
 
 
-***
-
-### 20241023_210129
+### SQH Zombie Alien Pointer
 ![20241023_210129](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/SQH_Related/20241023_210129.gif)
 
 
 ***
 
 ### back_to_work
-![back_to_work](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/SQH_Related/back_to_work.mp4)
+[![back_to_work](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/SQH_Related/back_to_work.jpg)](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/SQH_Related/back_to_work.mp4)
 
 
 ***
@@ -424,13 +424,13 @@ Some gifs may have been upscaled and/or slightly edited
 ***
 
 ### SQH Airplane 1
-![SQH Airplane 1](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/SQH_Related/SQH%20Airplane%201.mp4)
+[![SQH Airplane 1](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/SQH_Related/SQH%20Airplane%201.jpg)](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/SQH_Related/SQH%20Airplane%201.mp4)
 
 
 ***
 
 ### SQH Airplane 2
-![SQH Airplane 2](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/SQH_Related/SQH%20Airplane%202.mp4)
+[![SQH Airplane 2](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/SQH_Related/SQH%20Airplane%202.jpg)](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/SQH_Related/SQH%20Airplane%202.mp4)
 
 
 ***
