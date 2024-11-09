@@ -2,19 +2,29 @@
 
 ## Index
 
+* [Indiana Jones and the Fate of Atlantis](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#indiana-jones-and-the-fate-of-atlantis)
 
-* Indiana Jones and the Fate of Atlantis
-* King's Quest III - To Heir is Human
-* King's Quest VI - Heir Today, Gone Tomorrow
-* Loom
-* The Secret of Monkey Island
-* Monkey Island 2 LeChuck's Revenge
-* The Curse of Monkey Island
-* Police Quest II - The Vengeance
-* Sam and Max - Hit the Road
-* Space Quest I - The Sarien Encounter
-* The Dig
-* Tex Murphy Under a Killing Moon
+* [King's Quest III - To Heir is Human](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#King's-Quest-III---To-Heir-is-Human)
+
+* [King's Quest VI - Heir Today, Gone Tomorrow](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#King's-Quest-VI---Heir-Today,-Gone-Tomorrow)
+
+* [Loom](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#Loom)
+
+* [The Secret of Monkey Island](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#The-Secret-of-Monkey-Island)
+
+* [Monkey Island 2 LeChuck's Revenge](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#Monkey-Island-2-LeChuck's-Revenge)
+
+* [The Curse of Monkey Island](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#The-Curse-of-Monkey-Island)
+
+* [Police Quest II - The Vengeance](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#Police-Quest-II---The-Vengeance)
+
+* [Sam and Max - Hit the Road](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#Sam-and-Max---Hit-the-Road)
+
+* [Space Quest I - The Sarien Encounter](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#Space-Quest-I---The-Sarien-Encounter)
+
+* [The Dig](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#The-Dig)
+
+* [Tex Murphy Under a Killing Moon](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#Tex-Murphy-Under-a-Killing-Moon)
 
 
 <Details><Summary>Symbol Legend:</Summary>
