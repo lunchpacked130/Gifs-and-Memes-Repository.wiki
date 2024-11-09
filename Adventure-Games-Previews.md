@@ -192,7 +192,7 @@ Slappy Juggles. ○ ¡1
 ### Police Quest II - The Vengeance
 
 Driving. (full loop) ■ ¡2
-![PQ2 - Driving full loop] (https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Adventure_Games/PQ2%20-%20Driving%20full%20loop.gif)
+![PQ2 - Driving full loop](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Adventure_Games/PQ2%20-%20Driving%20full%20loop.gif)
 
 ***
 
@@ -224,6 +224,7 @@ Checking out the hole in the wall. ■ ¡2
 ### The Dig
 
 Landscape 1 ○ ¡3
+
 ![The Dig - Landscape 1](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Adventure_Games/The%20Dig%20-%20Landscape%201.gif)
 
 ***
