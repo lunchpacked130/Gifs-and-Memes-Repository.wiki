@@ -1,6 +1,6 @@
-Adventure Game Gifs
-## Index
-
+## Adventure Game Gifs
+<Details>
+<Summary>Index</Summary>
 * [Indiana Jones and the Fate of Atlantis](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#indiana-jones-and-the-fate-of-atlantis)
 
 * [King's Quest III - To Heir is Human](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#Kings-Quest-III---To-Heir-is-Human)
@@ -24,30 +24,9 @@ Adventure Game Gifs
 * [The Dig](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#The-Dig)
 
 * [Tex Murphy Under a Killing Moon](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#Tex-Murphy-Under-a-Killing-Moon)
-
-
-<Details><Summary>Symbol Legend:</Summary>
-
-● = Sourced from original sprites/assets. (Found online/extracted from original assets)
-
-■ = Sourced from Video clips.
-
-○ = Upscaled and/or Cropped.
-
-□ = Edited. (Slight edits for time/animation, simple blemish fixes, removed/transparent background. No major changes from the original source)
-
-▪︎ = My original creation. (Unique creation, from adding "subtitles" to unique creations. assets can come from various sources)
-
-¡# = Source corresponds to the number used in place of # in the List of Sources.
-
-¿# = Additional context provided, context corresponds to the number used in place of # in the List of Additional Context.
-
 </Details>
 
-
- ***
-## Previews
-
+***
 
 ### Indiana Jones and The Fate of Atlantis
 
