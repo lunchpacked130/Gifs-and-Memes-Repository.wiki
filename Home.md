@@ -52,7 +52,7 @@ A collection of Death Messages and other creations made on [Deathgenerator.com](
 ***
 
 ## Other stuff
-![Cat Warmer 2000](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Other_Stuff/catwarmer.jpg)
+![Cat Warmer 2000](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Other_Stuff/catwarmer.gif)
 
 <Details><Summary>Details:</Summary>
 Various GIFs and memes that doesn’t fit in the other categories
