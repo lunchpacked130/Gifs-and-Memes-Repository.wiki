@@ -1,4 +1,6 @@
 ## Adventure Game Gifs
+
+
 <Details>
 <Summary>Index</Summary>
 * [Indiana Jones and the Fate of Atlantis](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#indiana-jones-and-the-fate-of-atlantis)
@@ -25,6 +27,8 @@
 
 * [Tex Murphy Under a Killing Moon](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games-Previews#Tex-Murphy-Under-a-Killing-Moon)
 </Details>
+
+![MI1 - Guybrush spyglass](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Adventure_Games/MI1%20-%20Guybrush%20spyglass.gif)
 
 ***
 
