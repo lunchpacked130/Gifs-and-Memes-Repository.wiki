@@ -1,4 +1,7 @@
 # Videos
+
+![indysoup](http://i.ytimg.com/vi/Nl_O2rdVRW8/hqdefault.jpg)
+
 >[!NOTE]
 > These videos are hosted on youtube.
 > Embedding on github is not possible.
