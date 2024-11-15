@@ -1,5 +1,6 @@
- Other stuff 
+# Other stuff 
 
+![Cat Warmer 2000](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Other_Stuff/catwarmer.jpg)
 
 ***
 
