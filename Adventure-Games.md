@@ -77,46 +77,55 @@ The looming loom of Loom.
 
 Dancing Bob.
 ![MI1 - Dancing Bob](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Adventure_Games/MI1%20-%20Dancing%20Bob.gif)
+[Source: Legend of Monkey Island Fansite](https://legendofmi.com/animatedgifs/mi1/)
 
 ***
  
 Forest walk 1.
 ![MI1 - Forest Walk 1](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Adventure_Games/MI1%20-%20Forest%20Walk%201.gif)
+[Source: Legend of Monkey Island Fansite](https://legendofmi.com/animatedgifs/mi1/)
 
 ***
  
 Forest walk 2.
 ![MI1 - Forest Walk 2](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Adventure_Games/MI1%20-%20Forest%20Walk%202.gif)
+[Source: Legend of Monkey Island Fansite](https://legendofmi.com/animatedgifs/mi1/)
 
 ***
  
 Guybrush digging.
 ![MI1 - Guybrush Digging](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Adventure_Games/MI1%20-%20Guybrush%20Digging.gif)
+[Source: Legend of Monkey Island Fansite](https://legendofmi.com/animatedgifs/mi1/)
 
 ***
  
 Guybrush Fencing.
 ![MI1 - Guybrush Fencing](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Adventure_Games/MI1%20-%20Guybrush%20Fencing.gif)
+[Source: Legend of Monkey Island Fansite](https://legendofmi.com/animatedgifs/mi1/)
 
 ***
  
 Guybrush pulls out his magic... spyglass?
 ![MI1 - Guybrush spyglass](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Adventure_Games/MI1%20-%20Guybrush%20spyglass.gif)
+[Source: Legend of Monkey Island Fansite](https://legendofmi.com/animatedgifs/mi1/)
 
 ***
  
 Monkey hanging around.
 ![MI1 - Hanging monkey](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Adventure_Games/MI1%20-%20Hanging%20monkey.gif)
+[Source: Legend of Monkey Island Fansite](https://legendofmi.com/animatedgifs/mi1/)
 
 ***
  
 Lamp Swinger.
 ![MI1 - Lamp Swinger](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Adventure_Games/MI1%20-%20Lamp%20Swinger.gif)
+[Source: Legend of Monkey Island Fansite](https://legendofmi.com/animatedgifs/mi1/)
 
 ***
  
 Guybrush using HPS (Head Positioning System).
 ![MI1 - Navigate Ahead](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Adventure_Games/MI1%20-%20Navigate%20Ahead.gif)
+[Source: Legend of Monkey Island Fansite](https://legendofmi.com/animatedgifs/mi1/)
 
 ***
  
@@ -127,6 +136,7 @@ Seagull Bothering.
  
 Stan.
 ![MI1 - Stan](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Adventure_Games/MI1%20-%20Stan.gif)
+[Source: Legend of Monkey Island Fansite](https://legendofmi.com/animatedgifs/mi1/)
 
 
 ***
@@ -136,11 +146,13 @@ Stan.
 
 Guybrush blows his horn.
 ![MI2 - Guybrush blows his horn](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Adventure_Games/MI2%20-%20Guybrush%20blows%20his%20horn.gif)
+[Source: Legend of Monkey Island Fansite](https://legendofmi.com/animatedgifs/mi2/)
 
 ***
  
 Guybrush is digging this.
 ![MI2 - Guybrush Digging](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Adventure_Games/MI2%20-%20Guybrush%20Digging.gif)
+[Source: Legend of Monkey Island Fansite](https://legendofmi.com/animatedgifs/mi2/)
 
 ***
  
@@ -151,11 +163,13 @@ Guybrush is just hanging around.
  
 Guybrush; Champion Spittler.
 ![MI2 - Guybrush Spittle](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Adventure_Games/MI2%20-%20Guybrush%20Spittle.gif)
+[Source: Legend of Monkey Island Fansite](https://legendofmi.com/animatedgifs/mi2/)
 
 ***
 
 Largo shakes down Guybrush. 
 ![MI2 - Largo shakes down Guybrush](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Adventure_Games/MI2%20-%20Largo%20shakes%20down%20Guybrush.gif)
+[Source: Legend of Monkey Island Fansite](https://legendofmi.com/animatedgifs/mi2/)
 
 
 ***
@@ -165,6 +179,7 @@ Largo shakes down Guybrush.
 
 Slappy Juggles. 
 ![MI3 - Slappy Juggles](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Adventure_Games/MI3%20-%20Slappy%20Juggles.gif)
+[Source: Legend of Monkey Island Fansite](https://legendofmi.com/animatedgifs/mi3/)
 
 
 ***
