@@ -1,7 +1,25 @@
 # Welcome to my Gifs-and-Memes-Repository wiki!
 
+<details><summary>Index</summary>
+[Adventure Game GIFs](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki#adventure-game-gifs)
+
+[Death Generator Creations](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki#death-generator-creations)
+
+[Other Stuff](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki#other-stuff)
+
+[PainTrain](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki#paintrain)
+
+[SQH Related Memes and GIFs](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki#sqh-related-memes-and-gifs)
+
+[Videos](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki#videos)
+
+[Tools](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki#tools)
+
+[Links](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki#links)
+</details>
 
 
+***
 
 ## Adventure Game GIFs
 
@@ -12,7 +30,10 @@ A collection of landscape, scene and sprite GIFs, sourced from various adventure
 
 [Go To Adventure Game GIFs](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Adventure-Games)
 </details>
+
+[Back to top](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki#welcome-to-my-gifs-and-memes-repository-wiki)
  
+
 ***
 
 ## Death Generator Creations
@@ -23,7 +44,10 @@ A collection of Death Messages and other creations made on [Deathgenerator.com](
 
 [Go To Death Generator creations](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Death-Generator-Creations)
 </details>
+
+[Back to top](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki#welcome-to-my-gifs-and-memes-repository-wiki)
  
+
 ***
 
 ## Other stuff
@@ -34,7 +58,10 @@ Various GIFs and memes that doesn’t fit in the other categories
  
 [Go To Other Stuff](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Other-stuff)
 </details>
+
+[Back to top](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki#welcome-to-my-gifs-and-memes-repository-wiki)
  
+
 ***
  
 ## PainTrain
@@ -52,7 +79,10 @@ Fair warning given!
 
 [Go To PainTrain GIFs and memes](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/PainTrain)
 </details>
+
+[Back to top](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki#welcome-to-my-gifs-and-memes-repository-wiki)
  
+
 ***
 
 ## SQH Related memes and GIFs
@@ -65,7 +95,10 @@ A collection of GIFs and memes related to Space Quest Historian's (SQH) streams,
 
 [Go To SQH Related memes](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/SQH-Related)
 </details>
+
+[Back to top](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki#welcome-to-my-gifs-and-memes-repository-wiki)
  
+
 ***
 
 ## Videos
@@ -78,6 +111,9 @@ These typically include audio.
 [Go To Videos](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Videos)
 </details>
 
+[Back to top](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki#welcome-to-my-gifs-and-memes-repository-wiki)
+
+
 ***
 
 ## Tools
@@ -88,6 +124,9 @@ A collection of online web tools i often find useful.
 [Go To Tools](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Tools)
 </details>
 
+[Back to top](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki#welcome-to-my-gifs-and-memes-repository-wiki)
+
+
 ***
 
 ## Links
@@ -96,3 +135,5 @@ A collection of links.
 
 [Go To Links](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki/Links)
 </details>
+
+[Back to top](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki#welcome-to-my-gifs-and-memes-repository-wiki)
