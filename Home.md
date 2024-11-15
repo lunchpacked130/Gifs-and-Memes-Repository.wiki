@@ -1,4 +1,4 @@
-# Welcome to my Gifs-and-Memes-Repository wiki!
+# Welcome to my Gifs and Memes Repository!
 
 <details><summary>Index</summary>
 
