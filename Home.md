@@ -38,7 +38,6 @@ Various GIFs and memes that doesn’t fit in the other categories
 ***
  
 ## PainTrain
-
 >[!WARNING]
 > PAINTRAIN SECTION CONTAINS CGA
 >
@@ -57,6 +56,7 @@ Fair warning given!
 ***
 
 ## SQH Related memes and GIFs
+![20241023_210129](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/SQH_Related/20241023_210129.gif) 
 
 <Details><Summary>Details:</Summary>
 A collection of GIFs and memes related to Space Quest Historian's (SQH) streams, videos and community
@@ -69,6 +69,7 @@ A collection of GIFs and memes related to Space Quest Historian's (SQH) streams,
 ***
 
 ## Videos
+![indysoup](http://i.ytimg.com/vi/Nl_O2rdVRW8/hqdefault.jpg)
 
 <Details><Summary>Details:</Summary>
 A collection of video memes.
