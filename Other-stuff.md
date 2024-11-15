@@ -41,3 +41,9 @@
 ### Yeast Quest - The Yeast Within
 
 ![Yeast Quest](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Other_Stuff/yeastquest.gif)
+
+***
+
+### Scum Soft Logo
+
+![Scum Soft](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Other_Stuff/ScummSoft.gif)
