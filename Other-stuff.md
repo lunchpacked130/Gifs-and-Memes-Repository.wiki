@@ -24,3 +24,20 @@
 
 ![You annoy me kid](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Other_Stuff/You%20annoy%20me%20kid.png)
 
+***
+
+### A promotional fee was paid by Sprint
+
+![Sprint Promotional](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Other_Stuff/sprintpromo.gif)
+
+***
+
+### Customer service NOT provided by Sprint
+
+![Sprint Service](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Other_Stuff/sprintservice.gif)
+
+***
+
+### Yeast Quest - The Yeast Within
+
+![Yeast Quest](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/blob/main/Other_Stuff/yeastquest.gif)
