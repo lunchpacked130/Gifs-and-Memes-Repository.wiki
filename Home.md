@@ -1,6 +1,7 @@
 # Welcome to my Gifs-and-Memes-Repository wiki!
 
 <details><summary>Index</summary>
+
 [Adventure Game GIFs](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki#adventure-game-gifs)
 
 [Death Generator Creations](https://github.com/lunchpacked130/Gifs-and-Memes-Repository/wiki#death-generator-creations)
